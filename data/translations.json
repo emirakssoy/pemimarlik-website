@@ -1,0 +1,56 @@
+{
+  "nav": {
+    "home": {"tr": "Ana Sayfa", "en": "Home"},
+    "projects": {"tr": "Projeler", "en": "Projects"},
+    "about": {"tr": "Hakkimizda", "en": "About"},
+    "contact": {"tr": "Iletisim", "en": "Contact"}
+  },
+  "hero": {
+    "title": {"tr": "Mekanlarinizi Tasarliyoruz", "en": "We Design Your Spaces"},
+    "subtitle": {"tr": "Ic mimarlik ve dekorasyon cozumleri", "en": "Interior architecture and decoration solutions"}
+  },
+  "categories": {
+    "all": {"tr": "Tumu", "en": "All"},
+    "alkent": {"tr": "Alkent", "en": "Alkent"},
+    "villa": {"tr": "Villa", "en": "Villa"},
+    "magaza": {"tr": "Magaza", "en": "Store"},
+    "fuar": {"tr": "Fuar", "en": "Exhibition"}
+  },
+  "projects": {
+    "title": {"tr": "Projelerimiz", "en": "Our Projects"},
+    "viewAll": {"tr": "Tum Projeleri Gor", "en": "View All Projects"},
+    "featured": {"tr": "One Cikan Projeler", "en": "Featured Projects"}
+  },
+  "about": {
+    "title": {"tr": "Hakkimizda", "en": "About Us"},
+    "team": {"tr": "Ekibimiz", "en": "Our Team"},
+    "approach": {"tr": "Yaklasimimiz", "en": "Our Approach"}
+  },
+  "contact": {
+    "title": {"tr": "Iletisim", "en": "Contact"},
+    "form": {
+      "name": {"tr": "Adiniz", "en": "Your Name"},
+      "email": {"tr": "E-posta", "en": "Email"},
+      "message": {"tr": "Mesajiniz", "en": "Your Message"},
+      "send": {"tr": "Gonder", "en": "Send"},
+      "success": {"tr": "Mesajiniz basariyla gonderildi!", "en": "Your message has been sent successfully!"},
+      "error": {"tr": "Bir hata olustu. Lutfen tekrar deneyin.", "en": "An error occurred. Please try again."}
+    },
+    "info": {
+      "address": {"tr": "Adres", "en": "Address"},
+      "phone": {"tr": "Telefon", "en": "Phone"},
+      "email": {"tr": "E-posta", "en": "Email"}
+    }
+  },
+  "footer": {
+    "copyright": {"tr": "Tum haklari saklidir.", "en": "All rights reserved."},
+    "followUs": {"tr": "Bizi Takip Edin", "en": "Follow Us"}
+  },
+  "common": {
+    "loading": {"tr": "Yukleniyor...", "en": "Loading..."},
+    "close": {"tr": "Kapat", "en": "Close"},
+    "next": {"tr": "Sonraki", "en": "Next"},
+    "prev": {"tr": "Onceki", "en": "Previous"},
+    "readMore": {"tr": "Devamini Oku", "en": "Read More"}
+  }
+}

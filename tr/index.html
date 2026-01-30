@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PE Mimarlık - İç Mimarlık. Villa, mağaza, fuar standı ve konut projelerinde uzman iç mimarlık hizmetleri.">
+  <meta name="keywords" content="iç mimarlık, mimarlık, dekorasyon, villa, mağaza, fuar, istanbul">
+  <title>PE Mimarlık | İç Mimarlık</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header header--dark">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo">
+          <img src="../logo.png" alt="PE Mimarlık" class="header__logo-img">
+          <span>PE Mimarlık</span>
+        </a>
+
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link nav__link--active">Ana Sayfa</a></li>
+            <li><a href="projeler.html" class="nav__link">Projeler</a></li>
+            <li><a href="hakkimizda.html" class="nav__link">Hakkımızda</a></li>
+            <li><a href="iletisim.html" class="nav__link">İletişim</a></li>
+          </ul>
+
+          <div class="lang-switch">
+            <button class="lang-switch__btn lang-switch__btn--active" data-lang="tr">TR</button>
+            <button class="lang-switch__btn" data-lang="en">EN</button>
+          </div>
+        </nav>
+
+        <button class="menu-toggle" aria-label="Menu">
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero__slider">
+      <div class="hero__slide hero__slide--active">
+        <img src="../VILLA/big/1.jpg" alt="Villa Projesi">
+      </div>
+      <div class="hero__slide">
+        <img src="../MAGAZA/big/1.jpg" alt="Mağaza Projesi">
+      </div>
+      <div class="hero__slide">
+        <img src="../PROJE/big/1.jpg" alt="Proje">
+      </div>
+      <div class="hero__slide">
+        <img src="../FUAR/big/1.jpg" alt="Fuar Standı">
+      </div>
+    </div>
+
+    <div class="hero__overlay"></div>
+
+    <div class="hero__content">
+      <h1 class="hero__title">Mekanlarınızı Tasarlıyoruz</h1>
+      <p class="hero__subtitle">İç Mimarlık ve Dekorasyon Çözümleri</p>
+    </div>
+
+    <div class="hero__scroll">
+      <span class="hero__scroll-text">Keşfet</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+
+    <div class="hero__nav">
+      <button class="hero__nav-dot hero__nav-dot--active"></button>
+      <button class="hero__nav-dot"></button>
+      <button class="hero__nav-dot"></button>
+      <button class="hero__nav-dot"></button>
+    </div>
+  </section>
+
+  <!-- Featured Projects -->
+  <section class="projects section">
+    <div class="container">
+      <div class="projects__header">
+        <h2 class="projects__title">Öne Çıkan Projeler</h2>
+        <div class="filter">
+          <button class="filter__btn filter__btn--active" data-filter="all">Tümü</button>
+          <button class="filter__btn" data-filter="alkent">Alkent</button>
+          <button class="filter__btn" data-filter="villa">Villa</button>
+          <button class="filter__btn" data-filter="magaza">Mağaza</button>
+          <button class="filter__btn" data-filter="fuar">Fuar</button>
+          <button class="filter__btn" data-filter="insaat">İnşaat</button>
+        </div>
+      </div>
+
+      <div class="projects__grid">
+        <!-- Projects will be loaded dynamically -->
+      </div>
+
+      <div class="projects__more">
+        <a href="projeler.html" class="btn">Tüm Projeleri Gör</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Preview -->
+  <section class="about section section--dark">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__content">
+          <span class="about__label">Hakkımızda</span>
+          <h2 class="about__title">PE Mimarlık</h2>
+          <p class="about__text" style="color: rgba(255,255,255,0.9);">
+            <strong>PE Mimarlık İç Mimarlık</strong> olarak mimari serüvenimize, 1989 yılında İstanbul'da attığımız sağlam temellerle başladık. Kuruluşumuzdan bugüne, sahip olduğumuz vizyonu ve disiplini koruyarak faaliyetlerimizi sürdürmeye devam ediyoruz.
+          </p>
+          <p class="about__text" style="color: rgba(255,255,255,0.9);">
+            Firmamız, Yük. Mimar A. Aziz Aksoy ve İç Mimar Selim Sahatçiu'nun profesyonel birikimi üzerinde yükselmektedir.
+          </p>
+          <a href="hakkimizda.html" class="btn btn--white">Daha Fazla</a>
+        </div>
+        <div class="about__image">
+          <img src="../VILLA/big/21.jpg" alt="PE Mimarlık Çalışması">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact CTA -->
+  <section class="section">
+    <div class="container text-center">
+      <h2 class="mb-4">Projenizi Konuşalım</h2>
+      <p class="mb-8" style="color: var(--color-gray-600); max-width: 600px; margin-left: auto; margin-right: auto;">
+        Hayalinizdeki mekanı birlikte tasarlayalım. Projeleriniz için bizimle iletişime geçin.
+      </p>
+      <a href="iletisim.html" class="btn btn--filled">İletişime Geç</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <img src="../logo.png" alt="PE Mimarlık" class="footer__logo-img">
+          <div class="footer__logo">PE Mimarlık</div>
+          <p class="footer__tagline">İç Mimarlık ve Dekorasyon Çözümleri</p>
+        </div>
+
+        <div class="footer__nav">
+          <div>
+            <h4 class="footer__nav-title">Sayfalar</h4>
+            <ul class="footer__nav-list">
+              <li><a href="index.html" class="footer__nav-link">Ana Sayfa</a></li>
+              <li><a href="projeler.html" class="footer__nav-link">Projeler</a></li>
+              <li><a href="hakkimizda.html" class="footer__nav-link">Hakkımızda</a></li>
+              <li><a href="iletisim.html" class="footer__nav-link">İletişim</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="footer__nav-title">İletişim</h4>
+            <ul class="footer__nav-list">
+              <li><a href="mailto:aziz@pemimarlik.com.tr" class="footer__nav-link">aziz@pemimarlik.com.tr</a></li>
+              <li><a href="mailto:selim@pemimarlik.com.tr" class="footer__nav-link">selim@pemimarlik.com.tr</a></li>
+              <li><a href="https://maps.google.com/?q=Sakızağacı+Mah.+İstanbul+Cd.+Yeşilırmak+Apt.+No:112+D:2+Bakırköy/İstanbul" target="_blank" class="footer__nav-link">Sakızağacı Mah. Bakırköy, İstanbul</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>&copy; 1989 - 2024 PE Mimarlık. Tüm hakları saklıdır.</p>
+        <p>Websiteleriniz için <a href="mailto:emirakssoy@gmail.com" style="color: var(--color-gray-400);">emirakssoy@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox">
+    <span class="lightbox__close">&times;</span>
+    <span class="lightbox__nav lightbox__prev">&#10094;</span>
+    <img class="lightbox__image" src="" alt="">
+    <span class="lightbox__nav lightbox__next">&#10095;</span>
+    <div class="lightbox__counter"></div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>

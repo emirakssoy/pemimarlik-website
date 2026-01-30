@@ -1,0 +1,404 @@
+{
+  "projects": [
+    {
+      "id": 1,
+      "category": "alkent",
+      "title": {"tr": "Proje 1", "en": "Project 1"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/1.jpg", "PROJE/big/2.jpg", "PROJE/big/3.jpg"],
+      "thumbnail": "PROJE/big/1.jpg",
+      "featured": true,
+      "year": "2007"
+    },
+    {
+      "id": 2,
+      "category": "alkent",
+      "title": {"tr": "Proje 2", "en": "Project 2"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/4.jpg", "PROJE/big/5.jpg", "PROJE/big/6.jpg"],
+      "thumbnail": "PROJE/big/4.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 3,
+      "category": "alkent",
+      "title": {"tr": "Proje 3", "en": "Project 3"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/7.jpg", "PROJE/big/8.jpg", "PROJE/big/9.jpg"],
+      "thumbnail": "PROJE/big/7.jpg",
+      "featured": true,
+      "year": "2007"
+    },
+    {
+      "id": 4,
+      "category": "alkent",
+      "title": {"tr": "Proje 4", "en": "Project 4"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/10.jpg", "PROJE/big/11.jpg", "PROJE/big/12.jpg"],
+      "thumbnail": "PROJE/big/10.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 5,
+      "category": "alkent",
+      "title": {"tr": "Proje 5", "en": "Project 5"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/13.jpg", "PROJE/big/14.jpg", "PROJE/big/15.jpg"],
+      "thumbnail": "PROJE/big/13.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 6,
+      "category": "alkent",
+      "title": {"tr": "Proje 6", "en": "Project 6"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/16.jpg", "PROJE/big/17.jpg", "PROJE/big/18.jpg"],
+      "thumbnail": "PROJE/big/16.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 7,
+      "category": "alkent",
+      "title": {"tr": "Proje 7", "en": "Project 7"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/19.jpg", "PROJE/big/20.jpg", "PROJE/big/21.jpg"],
+      "thumbnail": "PROJE/big/19.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 8,
+      "category": "alkent",
+      "title": {"tr": "Proje 8", "en": "Project 8"},
+      "description": {"tr": "Mimari proje tasarımı", "en": "Architectural project design"},
+      "images": ["PROJE/big/22.jpg", "PROJE/big/23.jpg", "PROJE/big/24.jpg"],
+      "thumbnail": "PROJE/big/22.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 9,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 1", "en": "Villa Project 1"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/1.jpg", "VILLA/big/2.jpg", "VILLA/big/3.jpg", "VILLA/big/4.jpg", "VILLA/big/5.jpg"],
+      "thumbnail": "VILLA/big/1.jpg",
+      "featured": true,
+      "year": "2007"
+    },
+    {
+      "id": 10,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 2", "en": "Villa Project 2"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/6.jpg", "VILLA/big/7.jpg", "VILLA/big/8.jpg", "VILLA/big/9.jpg", "VILLA/big/10.jpg"],
+      "thumbnail": "VILLA/big/6.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 11,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 3", "en": "Villa Project 3"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/11.jpg", "VILLA/big/12.jpg", "VILLA/big/13.jpg", "VILLA/big/14.jpg", "VILLA/big/15.jpg"],
+      "thumbnail": "VILLA/big/11.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 12,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 4", "en": "Villa Project 4"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/16.jpg", "VILLA/big/17.jpg", "VILLA/big/18.jpg", "VILLA/big/19.jpg", "VILLA/big/20.jpg"],
+      "thumbnail": "VILLA/big/16.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 13,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 5", "en": "Villa Project 5"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/21.jpg", "VILLA/big/22.jpg", "VILLA/big/23.jpg", "VILLA/big/24.jpg", "VILLA/big/25.jpg"],
+      "thumbnail": "VILLA/big/21.jpg",
+      "featured": true,
+      "year": "2007"
+    },
+    {
+      "id": 14,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 6", "en": "Villa Project 6"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/26.jpg", "VILLA/big/27.jpg", "VILLA/big/28.jpg", "VILLA/big/29.jpg", "VILLA/big/30.jpg"],
+      "thumbnail": "VILLA/big/26.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 15,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 7", "en": "Villa Project 7"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/31.jpg", "VILLA/big/32.jpg", "VILLA/big/33.jpg", "VILLA/big/34.jpg", "VILLA/big/35.jpg"],
+      "thumbnail": "VILLA/big/31.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 16,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 8", "en": "Villa Project 8"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/36.jpg", "VILLA/big/37.jpg", "VILLA/big/38.jpg", "VILLA/big/39.jpg", "VILLA/big/40.jpg"],
+      "thumbnail": "VILLA/big/36.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 17,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 9", "en": "Villa Project 9"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/41.jpg", "VILLA/big/42.jpg", "VILLA/big/43.jpg", "VILLA/big/44.jpg", "VILLA/big/45.jpg"],
+      "thumbnail": "VILLA/big/41.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 18,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 10", "en": "Villa Project 10"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/46.jpg", "VILLA/big/47.jpg", "VILLA/big/48.jpg", "VILLA/big/49.jpg", "VILLA/big/50.jpg"],
+      "thumbnail": "VILLA/big/46.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 19,
+      "category": "villa",
+      "title": {"tr": "Villa Projesi 11", "en": "Villa Project 11"},
+      "description": {"tr": "Villa iç mimarlık tasarımı", "en": "Villa interior design"},
+      "images": ["VILLA/big/51.jpg", "VILLA/big/52.jpg", "VILLA/big/53.jpg", "VILLA/big/54.jpg", "VILLA/big/55.jpg"],
+      "thumbnail": "VILLA/big/51.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 20,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 1", "en": "Store Project 1"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/1.jpg", "MAGAZA/big/2.jpg", "MAGAZA/big/3.jpg", "MAGAZA/big/4.jpg", "MAGAZA/big/5.jpg"],
+      "thumbnail": "MAGAZA/big/1.jpg",
+      "featured": true,
+      "year": "2007"
+    },
+    {
+      "id": 21,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 2", "en": "Store Project 2"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/6.jpg", "MAGAZA/big/7.jpg", "MAGAZA/big/8.jpg", "MAGAZA/big/9.jpg", "MAGAZA/big/10.jpg"],
+      "thumbnail": "MAGAZA/big/6.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 22,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 3", "en": "Store Project 3"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/11.jpg", "MAGAZA/big/12.jpg", "MAGAZA/big/13.jpg", "MAGAZA/big/14.jpg", "MAGAZA/big/15.jpg"],
+      "thumbnail": "MAGAZA/big/11.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 23,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 4", "en": "Store Project 4"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/16.jpg", "MAGAZA/big/17.jpg", "MAGAZA/big/18.jpg", "MAGAZA/big/19.jpg", "MAGAZA/big/20.jpg"],
+      "thumbnail": "MAGAZA/big/16.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 24,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 5", "en": "Store Project 5"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/21.jpg", "MAGAZA/big/22.jpg", "MAGAZA/big/23.jpg", "MAGAZA/big/24.jpg", "MAGAZA/big/25.jpg"],
+      "thumbnail": "MAGAZA/big/21.jpg",
+      "featured": true,
+      "year": "2007"
+    },
+    {
+      "id": 25,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 6", "en": "Store Project 6"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/26.jpg", "MAGAZA/big/27.jpg", "MAGAZA/big/28.jpg", "MAGAZA/big/29.jpg", "MAGAZA/big/30.jpg"],
+      "thumbnail": "MAGAZA/big/26.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 26,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 7", "en": "Store Project 7"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/31.jpg", "MAGAZA/big/32.jpg", "MAGAZA/big/33.jpg", "MAGAZA/big/34.jpg", "MAGAZA/big/35.jpg"],
+      "thumbnail": "MAGAZA/big/31.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 27,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 8", "en": "Store Project 8"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/36.jpg", "MAGAZA/big/37.jpg", "MAGAZA/big/38.jpg", "MAGAZA/big/39.jpg", "MAGAZA/big/40.jpg"],
+      "thumbnail": "MAGAZA/big/36.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 28,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 9", "en": "Store Project 9"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/41.jpg", "MAGAZA/big/42.jpg", "MAGAZA/big/43.jpg", "MAGAZA/big/44.jpg", "MAGAZA/big/45.jpg"],
+      "thumbnail": "MAGAZA/big/41.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 29,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 10", "en": "Store Project 10"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/46.jpg", "MAGAZA/big/47.jpg", "MAGAZA/big/48.jpg", "MAGAZA/big/49.jpg", "MAGAZA/big/50.jpg"],
+      "thumbnail": "MAGAZA/big/46.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 30,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 11", "en": "Store Project 11"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/51.jpg", "MAGAZA/big/52.jpg", "MAGAZA/big/53.jpg", "MAGAZA/big/54.jpg", "MAGAZA/big/55.jpg"],
+      "thumbnail": "MAGAZA/big/51.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 31,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 12", "en": "Store Project 12"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/56.jpg", "MAGAZA/big/57.jpg", "MAGAZA/big/58.jpg", "MAGAZA/big/59.jpg", "MAGAZA/big/60.jpg"],
+      "thumbnail": "MAGAZA/big/56.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 32,
+      "category": "magaza",
+      "title": {"tr": "Mağaza Projesi 13", "en": "Store Project 13"},
+      "description": {"tr": "Mağaza iç mimarlık ve dekorasyon", "en": "Store interior design and decoration"},
+      "images": ["MAGAZA/big/61.jpg", "MAGAZA/big/62.jpg", "MAGAZA/big/63.jpg", "MAGAZA/big/64.jpg", "MAGAZA/big/65.jpg"],
+      "thumbnail": "MAGAZA/big/61.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 33,
+      "category": "fuar",
+      "title": {"tr": "Fuar Standı 1", "en": "Exhibition Stand 1"},
+      "description": {"tr": "Fuar standı tasarımı ve uygulaması", "en": "Exhibition stand design and implementation"},
+      "images": ["FUAR/big/1.jpg", "FUAR/big/2.jpg", "FUAR/big/3.jpg"],
+      "thumbnail": "FUAR/big/1.jpg",
+      "featured": true,
+      "year": "2007"
+    },
+    {
+      "id": 34,
+      "category": "fuar",
+      "title": {"tr": "Fuar Standı 2", "en": "Exhibition Stand 2"},
+      "description": {"tr": "Fuar standı tasarımı ve uygulaması", "en": "Exhibition stand design and implementation"},
+      "images": ["FUAR/big/4.jpg", "FUAR/big/5.jpg", "FUAR/big/6.jpg"],
+      "thumbnail": "FUAR/big/4.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 35,
+      "category": "fuar",
+      "title": {"tr": "Fuar Standı 3", "en": "Exhibition Stand 3"},
+      "description": {"tr": "Fuar standı tasarımı ve uygulaması", "en": "Exhibition stand design and implementation"},
+      "images": ["FUAR/big/7.jpg", "FUAR/big/8.jpg", "FUAR/big/9.jpg"],
+      "thumbnail": "FUAR/big/7.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 36,
+      "category": "fuar",
+      "title": {"tr": "Fuar Standı 4", "en": "Exhibition Stand 4"},
+      "description": {"tr": "Fuar standı tasarımı ve uygulaması", "en": "Exhibition stand design and implementation"},
+      "images": ["FUAR/big/10.jpg", "FUAR/big/11.jpg", "FUAR/big/12.jpg"],
+      "thumbnail": "FUAR/big/10.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 37,
+      "category": "fuar",
+      "title": {"tr": "Fuar Standı 5", "en": "Exhibition Stand 5"},
+      "description": {"tr": "Fuar standı tasarımı ve uygulaması", "en": "Exhibition stand design and implementation"},
+      "images": ["FUAR/big/13.jpg", "FUAR/big/14.jpg", "FUAR/big/15.jpg"],
+      "thumbnail": "FUAR/big/13.jpg",
+      "featured": false,
+      "year": "2007"
+    },
+    {
+      "id": 38,
+      "category": "insaat",
+      "title": {"tr": "Aksoy Ailesi Bodrum Yazlık Ev", "en": "Aksoy Family Bodrum Summer House"},
+      "description": {"tr": "İnşaat taahhüt projesi", "en": "Construction project"},
+      "images": ["INSAAT-BODRUM/big/1.jpg", "INSAAT-BODRUM/big/2.jpg", "INSAAT-BODRUM/big/3.jpg", "INSAAT-BODRUM/big/4.jpg", "INSAAT-BODRUM/big/5.jpg", "INSAAT-BODRUM/big/6.jpg", "INSAAT-BODRUM/big/7.jpg", "INSAAT-BODRUM/big/8.jpg", "INSAAT-BODRUM/big/9.jpg", "INSAAT-BODRUM/big/10.jpg", "INSAAT-BODRUM/big/11.jpg", "INSAAT-BODRUM/big/12.jpg", "INSAAT-BODRUM/big/13.jpg", "INSAAT-BODRUM/big/14.jpg", "INSAAT-BODRUM/big/15.jpg", "INSAAT-BODRUM/big/16.jpg", "INSAAT-BODRUM/big/17.jpg"],
+      "thumbnail": "INSAAT-BODRUM/big/1.jpg",
+      "featured": true,
+      "year": "2010"
+    },
+    {
+      "id": 39,
+      "category": "insaat",
+      "title": {"tr": "Çatalca Yazlık", "en": "Çatalca Summer House"},
+      "description": {"tr": "İnşaat taahhüt projesi", "en": "Construction project"},
+      "images": ["INSAAT-CATALCA/big/1.jpg", "INSAAT-CATALCA/big/2.jpg"],
+      "thumbnail": "INSAAT-CATALCA/big/1.jpg",
+      "featured": false,
+      "year": "2017"
+    },
+    {
+      "id": 40,
+      "category": "insaat",
+      "title": {"tr": "İstanbul Ahenk Daire Dekorasyon", "en": "Istanbul Ahenk Apartment Decoration"},
+      "description": {"tr": "İnşaat taahhüt projesi", "en": "Construction project"},
+      "images": ["INSAAT-AHENK/big/1.jpg", "INSAAT-AHENK/big/2.jpg", "INSAAT-AHENK/big/3.jpg", "INSAAT-AHENK/big/4.jpg", "INSAAT-AHENK/big/5.jpg", "INSAAT-AHENK/big/6.jpg", "INSAAT-AHENK/big/7.jpg", "INSAAT-AHENK/big/8.jpg"],
+      "thumbnail": "INSAAT-AHENK/big/1.jpg",
+      "featured": false,
+      "year": "2017"
+    }
+  ]
+}

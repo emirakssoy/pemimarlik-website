@@ -1,0 +1,84 @@
+{
+    "site": {
+        "name": {
+            "tr": "PE Mimarlık",
+            "en": "PE Architecture"
+        },
+        "tagline": {
+            "tr": "İç Mimarlık",
+            "en": "Interior Architecture"
+        },
+        "emails": {
+            "aziz": "aziz@pemimarlik.com.tr",
+            "selim": "selim@pemimarlik.com.tr"
+        },
+        "phones": {
+            "aziz": "+90 532 313 18 42",
+            "selim": "+90 537 930 66 02"
+        },
+        "address": {
+            "tr": "Sakızağacı Mah. İstanbul Cd. Yeşilırmak Apt. No:112 D:2 Bakırköy/İstanbul",
+            "en": "Sakızağacı Mah. İstanbul Cd. Yeşilırmak Apt. No:112 D:2 Bakırköy/İstanbul",
+            "maps_url": "https://maps.google.com/?q=Sakızağacı+Mah.+İstanbul+Cd.+Yeşilırmak+Apt.+No:112+D:2+Bakırköy/İstanbul"
+        },
+        "social": {
+            "instagram": "",
+            "linkedin": "",
+            "facebook": ""
+        }
+    },
+    "about": {
+        "title": {
+            "tr": "Hakkimizda",
+            "en": "About Us"
+        },
+        "description": {
+            "tr": "PE Mimarlık İç Mimarlık olarak mimari serüvenimize, 1989 yılında İstanbul'da attığımız sağlam temellerle başladık. Kuruluşumuzdan bugüne, sahip olduğumuz vizyonu ve disiplini koruyarak faaliyetlerimizi sürdürmeye devam ediyoruz.\r\n\r\nFirmamız, Yük. Mimar A. Aziz Aksoy ve İç Mimar Selim Sahatçiu'nun profesyonel birikimi üzerinde yükselmektedir.",
+            "en": "PE Architecture Interior Design started our architectural journey with solid foundations in Istanbul in 1989. From our establishment to today, we continue our activities by preserving our vision and discipline.\r\n\r\nOur company is built on the professional experience of Arch. A. Aziz Aksoy and Interior Architect Selim Sahatçiu."
+        },
+        "team": [
+            {
+                "name": "A. Aziz Aksoy",
+                "title": {
+                    "tr": "Kurucu Ortak, Yüksek Mimar",
+                    "en": "Founding Partner, Architect"
+                },
+                "bio": {
+                    "tr": "Mimarlık eğitimini Mimar Sinan Güzel Sanatlar Üniversitesi'nde tamamlayan kurucu ortağımız, mesleki yaklaşımını mekânın bağlamını doğru okumak ve sürdürülebilir çözümler üretmek üzerine kurar. Tasarım sürecinde işlevsellik, estetik ve teknik dengeyi bir arada ele alır.",
+                    "en": "Our founding partner, who completed his architecture education at Mimar Sinan Fine Arts University, bases his professional approach on correctly reading the context of the space and producing sustainable solutions. In the design process, he handles functionality, aesthetics and technical balance together."
+                },
+                "image": "assets/images/aziz-aksoy.jpg"
+            },
+            {
+                "name": "Selim Sahatçiu",
+                "title": {
+                    "tr": "Kurucu Ortak, İç Mimar",
+                    "en": "Founding Partner, Interior Architect"
+                },
+                "bio": {
+                    "tr": "Tatbiki Güzel Sanatlar Yüksekokulu mezunu kurucu ortağımız, iç mekân tasarımında kullanıcı deneyimini ve detay kalitesini ön planda tutar. Mekânın kimliğini güçlendiren, zamansız ve uygulanabilir tasarım anlayışıyla projelere yön verir.",
+                    "en": "Our founding partner, a graduate of the School of Applied Fine Arts, prioritizes user experience and detail quality in interior design. He guides projects with a timeless and applicable design approach that strengthens the identity of the space."
+                },
+                "image": "assets/images/selim-sahatciu.jpg"
+            }
+        ]
+    },
+    "hero": {
+        "title": {
+            "tr": "Mekanlarınızı Tasarlıyoruz",
+            "en": "We Design Your Spaces"
+        },
+        "subtitle": {
+            "tr": "İç Mimarlık ve Dekorasyon Çözümleri",
+            "en": "Interior Architecture and Decoration Solutions"
+        }
+    },
+    "footer": {
+        "copyright_start": "1989",
+        "copyright_end": "2024"
+    },
+    "admin": {
+        "username": "admin",
+        "password_hash": "SET_YOUR_OWN_HASH"
+    }
+}

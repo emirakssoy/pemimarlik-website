@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="PE Architecture Projects - Villa, store, exhibition stand and residential interior design projects.">
+  <title>Projects | PE Architecture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__inner">
+        <a href="index.html" class="header__logo">
+          <img src="../logo.png" alt="PE Architecture" class="header__logo-img">
+          <span>PE Architecture</span>
+        </a>
+        <nav class="nav">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Home</a></li>
+            <li><a href="projects.html" class="nav__link nav__link--active">Projects</a></li>
+            <li><a href="about.html" class="nav__link">About</a></li>
+            <li><a href="contact.html" class="nav__link">Contact</a></li>
+          </ul>
+          <div class="lang-switch">
+            <button class="lang-switch__btn" data-lang="tr">TR</button>
+            <button class="lang-switch__btn lang-switch__btn--active" data-lang="en">EN</button>
+          </div>
+        </nav>
+        <button class="menu-toggle" aria-label="Menu">
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+          <span class="menu-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-header">
+    <div class="container">
+      <h1 class="page-header__title">Our Projects</h1>
+      <p class="page-header__subtitle">Interior architecture and decoration works</p>
+    </div>
+  </div>
+
+  <section class="projects section">
+    <div class="container">
+      <div class="projects__header">
+        <div></div>
+        <div class="filter">
+          <button class="filter__btn filter__btn--active" data-filter="all">All</button>
+          <button class="filter__btn" data-filter="alkent">Alkent</button>
+          <button class="filter__btn" data-filter="villa">Villa</button>
+          <button class="filter__btn" data-filter="magaza">Store</button>
+          <button class="filter__btn" data-filter="fuar">Exhibition</button>
+          <button class="filter__btn" data-filter="insaat">Construction</button>
+        </div>
+      </div>
+      <div class="projects__grid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <img src="../logo.png" alt="PE Architecture" class="footer__logo-img">
+          <div class="footer__logo">PE Architecture</div>
+          <p class="footer__tagline">Interior Architecture and Decoration Solutions</p>
+        </div>
+        <div class="footer__nav">
+          <div>
+            <h4 class="footer__nav-title">Pages</h4>
+            <ul class="footer__nav-list">
+              <li><a href="index.html" class="footer__nav-link">Home</a></li>
+              <li><a href="projects.html" class="footer__nav-link">Projects</a></li>
+              <li><a href="about.html" class="footer__nav-link">About</a></li>
+              <li><a href="contact.html" class="footer__nav-link">Contact</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4 class="footer__nav-title">Contact</h4>
+            <ul class="footer__nav-list">
+              <li><a href="mailto:aziz@pemimarlik.com.tr" class="footer__nav-link">aziz@pemimarlik.com.tr</a></li>
+              <li><a href="mailto:selim@pemimarlik.com.tr" class="footer__nav-link">selim@pemimarlik.com.tr</a></li>
+              <li><a href="https://maps.google.com/?q=Sakızağacı+Mah.+İstanbul+Cd.+Yeşilırmak+Apt.+No:112+D:2+Bakırköy/İstanbul" target="_blank" class="footer__nav-link">Sakızağacı Mah. Bakirkoy, Istanbul</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 1989 - 2024 PE Architecture. All rights reserved.</p>
+        <p>For your websites <a href="mailto:emirakssoy@gmail.com" style="color: var(--color-gray-400);">emirakssoy@gmail.com</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox">
+    <span class="lightbox__close">&times;</span>
+    <span class="lightbox__nav lightbox__prev">&#10094;</span>
+    <img class="lightbox__image" src="" alt="">
+    <span class="lightbox__nav lightbox__next">&#10095;</span>
+    <div class="lightbox__counter"></div>
+  </div>
+
+  <script src="../assets/js/main.js"></script>
+</body>
+</html>
